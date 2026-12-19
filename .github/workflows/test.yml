@@ -1,12 +1,12 @@
 name: Test
 
-# Vitest and Supertest suite on every push to main and every pull request.
+# Vitest and Supertest suite on every push to master and every pull request.
 # The API runs in memory; rate limits are off in tests. No secrets or services are needed.
 
 on:
   push:
     branches:
-      - main
+      - master
     paths-ignore:
       - "**.md"
       - "docs/**"
