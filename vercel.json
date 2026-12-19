@@ -18,5 +18,6 @@
         }
       ]
     }
-  ]
+  ],
+  "ignoreCommand": "git diff --quiet \"${VERCEL_GIT_PREVIOUS_SHA:-HEAD^}\" HEAD -- . ':(exclude)*.md' ':(exclude)docs' ':(exclude)LICENSE' ':(exclude).gitignore' ':(exclude).github' ':(exclude).claude'"
 }
